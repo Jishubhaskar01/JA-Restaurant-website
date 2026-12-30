@@ -2,28 +2,15 @@
 <html lang="en">
 
 <head>
-    <meta name="robots" content="noindex, nofollow">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JA Restaurant | Online Food Ordering & Management</title>
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#fac031">
+    <title>JA Restaurant</title>
     <link rel="stylesheet" href="style.css">
-    <script src="app_bridge.js"></script>
-    <script>
-        // Enforce authentication gate: visitor cannot access website without registering & signing in
-        if (!AppBridge.getCurrentUser()) {
-            window.location.replace("login.html?redirect=index.html");
-        }
-    </script>
-</head>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
 
 <body>
-    <div style="background:#fffbeb; color:#92400e; padding:8px 16px; text-align:center; font-size:12px; font-weight:600; border-bottom:1px solid #fde68a;"><i class="fa-solid fa-graduation-cap"></i> Academic Demonstration Project - ARDENT Internship 2024 (AICTE Approved). For educational review only.</div>
-
 
     <section id="Home">
         <nav>
@@ -43,9 +30,7 @@
             <div class="icon">
                 <i class="fa-solid fa-magnifying-glass"></i>
                 <i class="fa-solid fa-heart"></i>
-                <a href="order.html" style="color:inherit;"><i class="fa-solid fa-cart-shopping"></i></a>
-            </div>
-            <div id="indexUserNav" style="display:flex; align-items:center; gap:8px;">
+                <i class="fa-solid fa-cart-shopping"></i>
             </div>
 
         </nav>
@@ -73,7 +58,7 @@
         </p>
 
         <div class="main_btn">
-            <a href="order.html">Order Now</a>
+            <a href="#">Order Now</a>
             <i class="fa-solid fa-angle-right"></i>
         </div>
     </section>
@@ -106,42 +91,8 @@
 
         </div>
 
-        <a href="order.html" class="about_btn">Order Now</a>
+        <a herf="#" class="about_btn">Order Now</a>
 
-    </div>
-
-
-    
-    <!-- Live Order Tracking Quick Banner (Requirement 5) -->
-    <div class="track_banner">
-        <div>
-            <h3><i class="fa-solid fa-map-location-dot" style="color:#fac031;"></i> Track Live Food Delivery</h3>
-            <p>Enter your Order ID (e.g. ORD-9281) to view real-time cooking & rider status.</p>
-        </div>
-        <form class="track_form_mini" onsubmit="event.preventDefault(); window.location.href='order.html?track=' + encodeURIComponent(document.getElementById('homeTrackInput').value.trim());">
-            <input type="text" id="homeTrackInput" placeholder="Enter Order ID..." required>
-            <button type="submit">Track Order</button>
-        </form>
-    </div>
-
-    <!-- Restaurant Listings & Outlets Directory (Requirement 2) -->
-    <div class="restaurants_section" id="Outlets">
-        <h1>Our<span>Outlets</span></h1>
-
-        <div class="restaurant_filter_bar">
-            <input type="search" id="homeOutletSearch" placeholder="Search outlet by name, location or cuisine...">
-            <select id="homeCuisineFilter">
-                <option value="all">All Cuisines</option>
-                <option value="Multi-Cuisine">Multi-Cuisine</option>
-                <option value="Italian">Italian & Pizza</option>
-                <option value="Biryani">Biryani & Mughlai</option>
-                <option value="Pan-Asian">Pan-Asian & Dim Sum</option>
-            </select>
-        </div>
-
-        <div class="restaurant_grid" id="homeOutletsGrid">
-            <!-- Dynamically populated from backend database -->
-        </div>
     </div>
 
 
@@ -206,7 +157,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -233,7 +184,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -260,7 +211,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -288,7 +239,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -315,7 +266,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -342,7 +293,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -370,7 +321,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -397,7 +348,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -424,7 +375,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -451,7 +402,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -478,7 +429,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -506,7 +457,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -533,7 +484,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -560,7 +511,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
             <div class="menu_card">
@@ -588,7 +539,7 @@
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star-half-stroke"></i>
                     </div>
-                    <a href="order.html" class="menu_btn">Order Now</a>
+                    <a href="#" class="menu_btn">Order Now</a>
                 </div>
             </div>
 
@@ -611,7 +562,7 @@
                     Toasted triangles layered with ham,
                     lettuce, and cheese, held together with a pick.
                 </p>
-                <a href="order.html" class="gallary_btn">Order Now</a>
+                <a href="#" class="gallary_btn">Order Now</a>
             </div>
             <div class="gallary_image">
                 <img src="images/gallary_2.jpg">
@@ -623,7 +574,7 @@
                     a lace-textured plate with pink flowers and
                     dried tea leaves.
                 </p>
-                <a href="order.html" class="gallary_btn">Order Now</a>
+                <a href="#" class="gallary_btn">Order Now</a>
             </div>
             <div class="gallary_image">
                 <img src="images/gallary_3.jpg">
@@ -633,7 +584,7 @@
                     A rich cupcake topped with a swirl of mocha
                     buttercream and chocolate chips, in a striped wrapper.
                 </p>
-                <a href="order.html" class="gallary_btn">Order Now</a>
+                <a href="#" class="gallary_btn">Order Now</a>
             </div>
             <div class="gallary_image">
                 <img src="images/gallary_4.jpg">
@@ -643,7 +594,7 @@
                     A sliced loaf with a crunchy oat topping and
                     plump blueberries, showing a purple-streaked crumb.
                 </p>
-                <a href="order.html" class="gallary_btn">Order Now</a>
+                <a href="#" class="gallary_btn">Order Now</a>
             </div>
             <div class="gallary_image">
                 <img src="images/gallary_5.jpg">
@@ -653,7 +604,7 @@
                     Black olives, red peppers, onions, tomatoes,
                     and melted cheese on a wooden board.
                 </p>
-                <a href="order.html" class="gallary_btn">Order Now</a>
+                <a href="#" class="gallary_btn">Order Now</a>
             </div>
             <div class="gallary_image">
                 <img src="images/gallary_6.jpg">
@@ -663,7 +614,7 @@
                     Dulce de leche frosting between the layers,
                     topped with strawberries, cherries, and blueberries.
                 </p>
-                <a href="order.html" class="gallary_btn">Order Now</a>
+                <a href="#" class="gallary_btn">Order Now</a>
             </div>
         </div>
     </div>
@@ -1020,24 +971,22 @@
 
             <div class="footer_tag">
                 <h2>Quick Link</h2>
-                <p><a href="#Home"><i class="fa-solid fa-angle-right"></i> Home</a></p>
-                <p><a href="#About"><i class="fa-solid fa-angle-right"></i> About Us</a></p>
-                <p><a href="#Outlets"><i class="fa-solid fa-angle-right"></i> Outlets Directory</a></p>
-                <p><a href="#Menu"><i class="fa-solid fa-angle-right"></i> Our Menu</a></p>
-                <p><a href="#Gallary"><i class="fa-solid fa-angle-right"></i> Photo Gallery</a></p>
-                <p><a href="#Review"><i class="fa-solid fa-angle-right"></i> Customer Reviews</a></p>
-                <p><a href="order.html"><i class="fa-solid fa-angle-right"></i> Order Online</a></p>
-                <p><a href="dashboard.html"><i class="fa-solid fa-angle-right"></i> Partner Portal</a></p>
+                <p>Home</p>
+                <p>About</p>
+                <p>Menu</p>
+                <p>Gallary</p>
+                <p>Review</p>
+                <p>Order</p>
             </div>
 
             <div class="footer_tag">
                 <h2>Contact</h2>
-                <p><a href="mailto:jishubhaskar00@gmail.com"><i class="fa-solid fa-envelope"></i> jishubhaskar00@gmail.com</a></p>
-                <p><a href="mailto:mistimondal8016@gmail.com"><i class="fa-solid fa-envelope"></i> mistimondal8016@gmail.com</a></p>
-                <p><a href="mailto:madhumitabanerjee04505@gmail.com"><i class="fa-solid fa-envelope"></i> madhumitabanerjee04505@gmail.com</a></p>
-                <p><a href="mailto:subhabadyakar25@gmail.com"><i class="fa-solid fa-envelope"></i> subhabadyakar25@gmail.com</a></p>
-                <p><a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a></p>
-                <p><i class="fa-solid fa-location-dot"></i> Central City, Park Street</p>
+                <p>mistimondal8016@gmail.com</p>
+                <p>madhumitabanerjee04505@gmail.com</p>
+                <p>subhabadyakar25@gmail.com</p>
+                <p>sumitvdomakeofc@gmail.com</p>
+                <p>subhadeepbera7983@gmail.com</p>
+                <p>jishubhaskar00@gmail.com</p>
             </div>
 
             <div class="footer_tag">
@@ -1071,76 +1020,6 @@
     </footer>
 
 
-
-    <script src="app_bridge.js"></script>
-    <script>
-        const money = n => "₹" + Number(n || 0).toFixed(2);
-        let outlets = AppBridge.DEFAULT_RESTAURANTS;
-
-        async function loadHomeOutlets() {
-            try {
-                const res = await fetch('/api/restaurants');
-                if (res.ok) {
-                    const data = await res.json();
-                    if (data.restaurants && data.restaurants.length) outlets = data.restaurants;
-                }
-            } catch(e) {}
-            renderHomeOutlets();
-        }
-
-        function renderHomeOutlets() {
-            const query = (document.getElementById('homeOutletSearch')?.value || '').toLowerCase();
-            const cuisine = document.getElementById('homeCuisineFilter')?.value || 'all';
-
-            const filtered = outlets.filter(r => {
-                const matchQ = r.name.toLowerCase().includes(query) || r.location.toLowerCase().includes(query) || r.cuisine.toLowerCase().includes(query);
-                const matchC = cuisine === 'all' || r.cuisine.toLowerCase().includes(cuisine.toLowerCase());
-                return matchQ && matchC;
-            });
-
-            const grid = document.getElementById('homeOutletsGrid');
-            if (!grid) return;
-            grid.innerHTML = filtered.map(r => `
-                <div class="restaurant_card">
-                    <img src="${r.image}" alt="${r.name}" class="restaurant_card_img" onerror="this.src='images/bg.png'">
-                    <div class="restaurant_card_body">
-                        <div>
-                            <h3>${r.name}</h3>
-                            <div class="cuisine">${r.cuisine}</div>
-                            <div class="info_line"><i class="fa-solid fa-location-dot"></i> ${r.location}</div>
-                            <div class="info_line"><i class="fa-solid fa-clock"></i> ${r.operatingHours}</div>
-                            <div class="info_line"><i class="fa-solid fa-motorcycle"></i> Radius: ${r.deliveryRadius} · ${r.deliveryTime}</div>
-                        </div>
-                        <div class="card_actions">
-                            <span style="font-weight:700; color:#b45309;">⭐ ${r.rating} (${r.reviewsCount})</span>
-                            <a href="order.html">Explore Menu</a>
-                        </div>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        document.getElementById('homeOutletSearch')?.addEventListener('input', renderHomeOutlets);
-        document.getElementById('homeCuisineFilter')?.addEventListener('change', renderHomeOutlets);
-
-        function renderUserSession() {
-            const user = AppBridge.getCurrentUser();
-            const nav = document.getElementById('indexUserNav');
-            if (!nav) return;
-            if (user) {
-                nav.innerHTML = `
-                    <span style="font-size:13px; font-weight:700; color:#1e293b; background:#f1f5f9; padding:6px 12px; border-radius:20px; border:1px solid #e2e8f0; display:inline-flex; align-items:center; gap:6px;">
-                        <i class="fa-solid fa-circle-user" style="color:#b45309;"></i> ${user.name ? user.name.split(' ')[0] : 'User'}
-                    </span>
-                    <button onclick="AppBridge.logout()" style="background:#ef4444; color:#fff; border:none; padding:6px 12px; border-radius:20px; font-size:12px; font-weight:600; cursor:pointer; display:inline-flex; align-items:center; gap:5px;" title="Log Out">
-                        <i class="fa-solid fa-right-from-bracket"></i> Log Out
-                    </button>`;
-            }
-        }
-
-        renderUserSession();
-        loadHomeOutlets();
-    </script>
 </body>
 
 </html>
