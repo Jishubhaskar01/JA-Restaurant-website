@@ -58,4 +58,4 @@ No build tools or backend server are required:
 
 ## Author
 
-Designed and built by **Jishu Bhaskar** (Student Web Development Project).
+Designed and built by **Jishu Bhaskar** .
